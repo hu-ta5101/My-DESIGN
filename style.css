@@ -1,5 +1,5 @@
 @charset "UTF-8";
-/*マテリアルスイーツ*/
+/*マテリアルスイーツ CSS*/
 body{font-family:"Yu Gothic",YuGothic,"MS Pゴシック",Meiryo;
      font-size:16px;
      background-image:url(../images/gold_back.jpg);
@@ -22,3 +22,7 @@ header{width:980px;
 
 h1{font-size:28px;
    color:crimson;}
+
+/*ナビゲーション CSS*/
+nav{padding-left:10px;
+    padding-right:10px;}
